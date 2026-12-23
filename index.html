@@ -102,6 +102,13 @@
 					font-size: 0.9rem;
 				}
 			}
+			@media screen and (min-width: 481px) and (max-width: 736px) {
+				#header nav ul li a {
+					padding: 0 0.25rem;
+					font-size: 0.75rem;
+					letter-spacing: 0.1rem;
+				}
+			}
 			html:has(body.is-article-visible),
 			body.is-article-visible {
 				scrollbar-width: none;
@@ -194,6 +201,50 @@
 				align-items: center;
 				justify-content: center;
 				align-self: center;
+			}
+			#work .project-item.project-cluster {
+				flex-direction: column;
+				align-items: stretch;
+			}
+			#work .project-sub {
+				display: flex;
+				align-items: center;
+				gap: 2rem;
+			}
+			#work .film-grid {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 1.25rem;
+			}
+			#work .film-thumb {
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				aspect-ratio: 16/9;
+				border-radius: 4px;
+				overflow: hidden;
+				background: rgba(255, 255, 255, 0.08);
+			}
+			#work .film-thumb img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				display: block;
+			}
+			#work .film-title {
+				display: block;
+				padding: 0.75rem 0.5rem;
+				font-size: 0.9rem;
+				line-height: 1.4;
+				text-align: center;
+			}
+			@media screen and (max-width: 736px) {
+				#work .project-sub {
+					flex-direction: column;
+				}
+				#work .film-grid {
+					grid-template-columns: 1fr;
+				}
 			}
 			#information .info-panel {
 				border: 1px solid rgba(255, 255, 255, 0.25);
@@ -302,14 +353,14 @@
 					<header id="header">
 						<div class="content">
 							<div class="inner">
-								<h1>GABRIEL MICHAEL</h1>
+								<h1>GABRIEL SULTANA</h1>
 								<p>A Portfolio Website</p>
 							</div>
 						</div>
 						<nav>
 							<ul>
-								<li><a href="#intro">Portfolio</a></li>
 								<li><a href="#work">Projects</a></li>
+								<li><a href="#intro">Photography</a></li>
 								<li><a href="#about">About</a></li>
 								<li><a href="#information">Information</a></li>
 								<!--<li><a href="#elements">Elements</a></li>-->
@@ -320,39 +371,45 @@
 				<!-- Main -->
 					<div id="main">
 
-						<!-- Portfolio -->
+						<!-- Photography -->
 							<article id="intro" style="width: 80rem; max-width: 95%;">
-								<h2 class="major">Portfolio</h2>
+								<h2 class="major">Photography</h2>
 								<div class="portfolio-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; margin: 2rem 0;">
 									<div class="portfolio-item">
 										<img src="images/2paqth.jpeg" alt="Portfolio Image 1" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/fav.JPEG" alt="Portfolio Image 2" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/boat.jpg" alt="Portfolio Image 2" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
 										<img src="images/bridge.jpg" alt="Portfolio Image 3" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/anim.jpg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/sunshine.jpg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
 										<img src="images/Coffee 2.jpg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/crain.jpeg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/fav.JPEG" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/Humanity's Lifeblood.PNG" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/gozo.jpeg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/menp.jpg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/temple.jpg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
 										<img src="images/heyman].JPEG" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 									<div class="portfolio-item">
-										<img src="images/cargill.JPG" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+										<img src="images/people.jpeg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+									</div>
+									<div class="portfolio-item">
+										<img src="images/sunset.jpeg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
+									</div>
+									<div class="portfolio-item">
+										<img src="images/tree.jpeg" alt="Portfolio Image" style="width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; cursor: pointer;" />
 									</div>
 								</div>
 							</article>
@@ -361,47 +418,54 @@
 							<article id="work">
 								<h2 class="major">Projects</h2>
 
-								<div class="project-item">
-									<div style="flex: 1;">
+								<div class="project-item project-cluster">
+									<div>
 										<h3 style="margin-top: 0; margin-bottom: 1rem;">Short Films</h3>
-										<p>This is my main channel where I post my own films. This includes a short film titled DASHIN. Shot in a documentary style, this film shows off a DoorDasher’s daily tasks with a comedic spin. The film allowed me to prove that I can capture a workday while still keeping the audience's attention.</p>
 									</div>
-									<div class="project-item-logo">
-										<a href="https://www.youtube.com/@gabrielmichaeI" target="_blank" rel="noopener noreferrer">
-											<img src="images/channels4_profile.jpg" alt="Project Logo 3" class="project-profile-img" />
+									<div class="film-grid">
+										<a class="film-card" href="https://www.youtube.com/watch?v=FhUOXyCEUxM" target="_blank" rel="noopener noreferrer">
+											<span class="film-thumb"><img src="images/Cargill Thumbnail.png" alt="" /></span>
+											<span class="film-title">Last Day At Cargill</span>
+										</a>
+
+										<a class="film-card" href="https://www.youtube.com/watch?v=zWni1bfmMFg" target="_blank" rel="noopener noreferrer">
+											<span class="film-thumb"><img src="images/Dashin Cover.png" alt="" /></span>
+											<span class="film-title">Dashin: The Story of America's Greatest DoorDasher</span>
 										</a>
 									</div>
 								</div>
 
-								<div class="project-item">
-									<div style="flex: 1;">
-										<h3 style="margin-top: 0; margin-bottom: 1rem;">Freelance Work</h3>
-										<p>This is my work for a channel with over 180,000 subscribers. I have made more than these three, but these are my favorites with one reaching almost 350,000 views. The appreciation of my work culminated in the owner of the channel to give me a shot at my own video, <i>see the third thumbnail</i>.</p>
+								<div class="project-item project-cluster">
+									<h3 style="margin: 0;">Freelance &amp; Video Essays</h3>
+									<div class="project-sub">
+										<div style="flex: 1;">
+											<h4 style="margin-top: 0; margin-bottom: 1rem;">Freelance Work</h4>
+											<p>This is my work for a channel with over 180,000 subscribers. I have made more than these three, but these are my favorites with one reaching almost 350,000 views. The appreciation of my work culminated in the owner of the channel to give me a shot at my own video, <i>see the third thumbnail</i>.</p>
+										</div>
+										<div class="project-item-thumbs">
+											<a href="https://www.youtube.com/watch?v=GpCZqKnPzxQ" target="_blank" rel="noopener noreferrer">
+												<img src="imag/vald.jpg" alt="Project Image 1" class="project-thumb" />
+											</a>
+											<a href="https://www.youtube.com/watch?v=dC_QAEnZ124" target="_blank" rel="noopener noreferrer">
+												<img src="imag/mookie.jpg" alt="Project Image 2" class="project-thumb" />
+											</a>
+											<a href="https://www.youtube.com/watch?v=SM7APslBUw8" target="_blank" rel="noopener noreferrer">
+												<img src="imag/harp.jpg" alt="Project Image 3" class="project-thumb" />
+											</a>
+										</div>
 									</div>
-									<div class="project-item-thumbs">
-										<a href="https://www.youtube.com/watch?v=GpCZqKnPzxQ" target="_blank" rel="noopener noreferrer">
-											<img src="imag/vald.jpg" alt="Project Image 1" class="project-thumb" />
-										</a>
-										<a href="https://www.youtube.com/watch?v=dC_QAEnZ124" target="_blank" rel="noopener noreferrer">
-											<img src="imag/mookie.jpg" alt="Project Image 2" class="project-thumb" />
-										</a>
-										<a href="https://www.youtube.com/watch?v=SM7APslBUw8" target="_blank" rel="noopener noreferrer">
-											<img src="imag/harp.jpg" alt="Project Image 3" class="project-thumb" />
-										</a>
+									<div class="project-sub">
+										<div style="flex: 1;">
+											<h4 style="margin-top: 0; margin-bottom: 1rem;">Personal Video Essay Channel</h4>
+											<p>This is my personal channel where I post baseball related video essays. I have developed my own unique style that has allowed me to accrue 2500 subscribers with only three videos. One of them collected over 40,000 views with another collecting 20,000. They are indicative of my ability to create an audience on social media. </p>
+										</div>
+										<div class="project-item-logo">
+											<a href="https://www.youtube.com/@welcometobaseball" target="_blank" rel="noopener noreferrer">
+												<img src="images/WTBB.png" alt="Project Logo 1" class="project-logo-img" />
+											</a>
+										</div>
 									</div>
 								</div>
-								<div class="project-item">
-									<div style="flex: 1;">
-										<h3 style="margin-top: 0; margin-bottom: 1rem;">Personal Video Essay Channel</h3>
-										<p>This is my personal channel where I post baseball related video essays. I have developed my own unique style that has allowed me to accrue 2500 subscribers with only three videos. One of them collected over 40,000 views with another collecting 20,000. They are indicative of my ability to create an audience on social media. </p>
-									</div>
-									<div class="project-item-logo">
-										<a href="https://www.youtube.com/@welcometobaseball" target="_blank" rel="noopener noreferrer">
-											<img src="images/WTBB.png" alt="Project Logo 1" class="project-logo-img" />
-										</a>
-									</div>
-								</div>
-
 
 							</article>
 
@@ -409,11 +473,8 @@
 							<article id="about">
 								<h2 class="major">About</h2>
 								<img src="images/headshot.jpeg" alt="Headshot" class="about-headshot" style="width: 300px; height: 300px; object-fit: cover; object-position: 32% center; border-radius: 4px; float: right; margin-left: 2rem; margin-bottom: 1rem;" />
-								<p>My name is Gabriel Michael and I am a film graduate from the University of Binghamton. I am making this website to be able to have my work all condensed in one area. I am open and ready to work in all areas of photography, film, or social media content.</p>
-								<p>Let me know of any potential projects you would think I would be a good fit for. I appreciate you taking the time to check out my work, if you would like to see a resume or contact info that will be in the information section.</p>
-								<div style="clear: both; margin-top: 2rem; text-align: right;">
-									<img src="images/unnamed.png" alt="Signature" style="max-width: 300px; height: 50px; opacity: 0.9;" />
-								</div>
+								<p>My name is Gabriel Sultana and I’m a film graduate from the University of Binghamton. My filmmaking journey began when I was twenty years old and I took a class that allowed you to have full creativity over a video project. Being able to express myself through a video set a light off in my head and lit a spark in me creatively that I hadn’t felt before.  Two and a half years later I’ve continued to progress as a filmmaker and it amazes me to think how little technical skill I had just a few years ago and how much I’ve been able to learn just from creating whatever comes through me.</p>
+								<div style="clear: both;"></div>
 							</article>
 
 						<!-- Information -->
@@ -426,7 +487,7 @@
 											<span class="icon solid fa-envelope" aria-hidden="true"></span>
 											<div>
 												<span class="info-label">Email</span>
-												<a href="mailto:gabriel.michaelx04@gmail.com" class="info-value">gabrielmichaelfilmmaking@gmail.com</a>
+												<a href="mailto:GabrielSultanaFilm@gmail.com" class="info-value">GabrielSultanaFilm@gmail.com</a>
 											</div>
 										</div>
 										<div class="info-row">
@@ -442,11 +503,11 @@
 									<h3>Resume</h3>
 									<p>View or download my resume below.</p>
 									<div class="resume-viewer">
-										<iframe src="images/Resume 2025 Updated.pdf" title="Gabriel Michael Resume" class="resume-embed"></iframe>
+										<iframe src="images/Gabriel Sultana Resume.pdf" title="Gabriel Sultana Resume" class="resume-embed"></iframe>
 									</div>
 									<ul class="actions resume-actions">
-										<li><a href="images/Resume 2025 Updated.pdf" class="button primary icon solid fa-file-pdf" target="_blank" rel="noopener noreferrer">View Resume</a></li>
-										<li><a href="images/Resume 2025 Updated.pdf" class="button icon solid fa-download" download>Download PDF</a></li>
+										<li><a href="images/Gabriel Sultana Resume.pdf" class="button primary icon solid fa-file-pdf" target="_blank" rel="noopener noreferrer">View Resume</a></li>
+										<li><a href="images/Gabriel Sultana Resume.pdf" class="button icon solid fa-download" download>Download PDF</a></li>
 									</ul>
 								</section>
 							</article>
